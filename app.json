@@ -1,0 +1,65 @@
+{
+  "expo": {
+    "name": "InventarioBodega",
+    "slug": "inventario",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0f172a"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Se necesita acceso a la cámara para fotografiar los artículos del inventario.",
+        "NSPhotoLibraryUsageDescription": "Se necesita acceso a la galería para guardar las fotos del inventario.",
+        "NSPhotoLibraryAddUsageDescription": "Se necesita permiso para guardar fotos del inventario en la galería."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0f172a"
+      },
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO"
+      ],
+      "package": "com.inventario.bodega"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Se necesita acceso a la cámara para fotografiar los artículos del inventario."
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Se necesita acceso a la galería para guardar fotos del inventario.",
+          "savePhotosPermission": "Permitir guardar fotos del inventario.",
+          "isAccessMediaLocationEnabled": true
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "La app necesita acceso a la galería para seleccionar fotos de artículos."
+        }
+      ],
+      "expo-font"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "59c68c40-59e5-451b-a4ff-80cd5707c647"
+      }
+    },
+    "owner": "del0chans-organization"
+  }
+}
